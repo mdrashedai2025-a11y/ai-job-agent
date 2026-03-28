@@ -1,0 +1,92 @@
+Mohammed Rashed Almaamari
+📧 mdrashed.ai2025@gmail.com | 📱 +966 503129258
+📍 Saudi Arabia | 🔗 linkedin.com/in/mohammed-rashed-894a071b9/
+
+--------------------------------------------------
+
+PROFESSIONAL SUMMARY
+AI & IT Engineer with 8+ years of experience across Artificial Intelligence, Machine Learning, IT Support, and Network Systems. Specialized in building AI-driven automation solutions, data pipelines, and intelligent systems using modern technologies including LLMs, NLP, and Computer Vision. Strong background in troubleshooting, system support, and enterprise environments.
+
+--------------------------------------------------
+
+TECHNICAL SKILLS
+
+AI & Machine Learning:
+- Machine Learning, Deep Learning, Predictive Modeling
+- LLMs, RAG, AI Agents, NLP, Computer Vision (OCR, CNN, Transformers)
+- TensorFlow, PyTorch, Scikit-learn, Hugging Face
+
+Data & Automation:
+- ETL/ELT, Data Pipelines, Data Integration
+- SQL, Data Modeling, Data Validation
+- Workflow Automation
+
+IT & Networking:
+- TCP/IP, DNS, DHCP, Network Troubleshooting
+- Windows Server, Active Directory
+- IT Support & Helpdesk
+
+Programming:
+- Python, SQL, JavaScript, C, C++, PHP
+
+Cloud & Tools:
+- AWS, GCP, Docker, Git, MySQL
+
+--------------------------------------------------
+
+PROFESSIONAL EXPERIENCE
+
+AI & Data Automation Engineer  
+2021 – Present  
+- Built AI systems using ML, NLP, and LLMs
+- Developed OCR + Transformer + RAG pipelines
+- Created AI agents for data automation and workflows
+- Designed data pipelines for analytics and enterprise systems
+
+Team Leader – Al-Sahab Trading Company (KSA)  
+2024 – 2025  
+- Led data platform and analytics development
+- Managed system operations and technical coordination
+- Provided data-driven insights for business decisions
+
+Call Center Representative – Standard Chartered Bank  
+2022 – 2024  
+- Handled customer issues and improved problem-solving skills
+- Managed high-volume operations with efficiency
+
+Web Developer – Animoon Designs  
+2017 – 2020  
+- Developed websites using HTML, CSS, JavaScript, PHP
+- Managed databases and system performance
+
+--------------------------------------------------
+
+KEY PROJECTS
+
+- Arabic Document AI System (OCR + NLP + RAG)
+- AI Agent for automated data processing
+- Machine Learning models for classification and prediction
+
+--------------------------------------------------
+
+EDUCATION
+
+PhD in Artificial Intelligence (In Progress) – 2021–2026  
+Master’s in Information Technology  
+Bachelor’s in Computer Science  
+
+--------------------------------------------------
+
+CERTIFICATIONS
+
+- AI Agents & Automation (n8n)
+- TensorFlow & Deep Learning
+- OCR & Computer Vision
+- IT Support (A+)
+
+--------------------------------------------------
+
+LANGUAGES
+
+- Arabic (Native)
+- English (Professional)
